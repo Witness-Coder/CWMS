@@ -1,0 +1,397 @@
+
+/* =========================================
+   DEVELOPER CONTACTS PAGE
+========================================= */
+
+.developer-contacts-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 30px 35px;
+    font-family: 'Inter', sans-serif;
+    color: #263445;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.developer-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 17px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #526174;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.developer-back-button:hover {
+    background: #2878d0;
+    color: #ffffff;
+    border-color: #2878d0;
+    transform: translateX(-3px);
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.developer-page-header {
+    max-width: 650px;
+    margin: 45px auto 30px;
+    text-align: center;
+}
+
+.developer-header-icon {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8f1ff;
+    color: #2878d0;
+    border-radius: 20px;
+    font-size: 30px;
+}
+
+.developer-eyebrow {
+    display: inline-block;
+    color: #2878d0;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.developer-page-header h2 {
+    font-size: 29px;
+    font-weight: 800;
+    color: #172b45;
+    margin-bottom: 12px;
+}
+
+.developer-page-header p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   MAIN CONTACT CARD
+========================================= */
+
+.developer-main-card {
+    max-width: 620px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #edf0f5;
+    border-radius: 17px;
+    box-shadow: 0 8px 30px rgba(25, 45, 75, 0.055);
+}
+
+/* =========================================
+   DEVELOPER PROFILE
+========================================= */
+
+.developer-profile-section {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.developer-avatar {
+    width: 67px;
+    height: 67px;
+    min-width: 67px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2878d0, #1659a7);
+    color: #ffffff;
+    font-size: 32px;
+}
+
+.developer-available {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #15966d;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.developer-available span {
+    width: 7px;
+    height: 7px;
+    background: #16b981;
+    border-radius: 50%;
+}
+
+.developer-profile-section h3 {
+    font-size: 19px;
+    font-weight: 750;
+    color: #24364b;
+    margin: 0 0 5px;
+}
+
+.developer-profile-section p {
+    font-size: 12px;
+    color: #8491a3;
+    margin: 0;
+}
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.developer-divider {
+    height: 1px;
+    background: #edf0f5;
+    margin: 25px 0;
+}
+
+/* =========================================
+   CONTACT HEADING
+========================================= */
+
+.developer-contact-heading {
+    margin-bottom: 17px;
+}
+
+.developer-contact-heading h4 {
+    font-size: 15px;
+    font-weight: 750;
+    color: #26384e;
+    margin-bottom: 5px;
+}
+
+.developer-contact-heading p {
+    font-size: 12px;
+    color: #8995a5;
+    margin: 0;
+}
+
+/* =========================================
+   CONTACT ITEMS
+========================================= */
+
+.developer-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    text-decoration: none;
+    background: #ffffff;
+    transition: all 0.25s ease;
+}
+
+.developer-contact-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(25, 45, 75, 0.07);
+    border-color: #d9e5f3;
+}
+
+.developer-contact-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.whatsapp-contact .developer-contact-icon {
+    background: #e7f9ef;
+    color: #20b96b;
+}
+
+.phone-contact .developer-contact-icon {
+    background: #e8f1ff;
+    color: #2878d0;
+}
+
+.email-contact .developer-contact-icon {
+    background: #fff1e8;
+    color: #e58b45;
+}
+
+.developer-contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+    flex: 1;
+}
+
+.developer-contact-details strong {
+    font-size: 13px;
+    font-weight: 750;
+    color: #34445a;
+}
+
+.developer-contact-details span {
+    font-size: 12px;
+    font-weight: 650;
+    color: #52647a;
+    overflow-wrap: anywhere;
+}
+
+.developer-contact-details small {
+    font-size: 10px;
+    color: #98a2b1;
+}
+
+.developer-contact-arrow {
+    color: #a0aaba;
+    font-size: 16px;
+    transition: all 0.2s ease;
+}
+
+.developer-contact-item:hover .developer-contact-arrow {
+    color: #2878d0;
+    transform: translate(2px, -2px);
+}
+
+/* =========================================
+   SUPPORT NOTICE
+========================================= */
+
+.developer-support-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 23px;
+    padding: 15px;
+    background: #f1f6fd;
+    border: 1px solid #e4edf9;
+    border-radius: 11px;
+}
+
+.support-notice-icon {
+    color: #2878d0;
+    font-size: 17px;
+    margin-top: 1px;
+}
+
+.developer-support-notice strong {
+    display: block;
+    color: #34516f;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.developer-support-notice p {
+    color: #71849a;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.developer-page-footer {
+    text-align: center;
+    margin: 30px auto 5px;
+}
+
+.developer-page-footer p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    color: #718096;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.developer-page-footer p i {
+    color: #2878d0;
+}
+
+.developer-page-footer span {
+    color: #a0aaba;
+    font-size: 10px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .developer-contacts-page {
+        padding: 20px 16px;
+    }
+
+    .developer-page-header {
+        margin-top: 35px;
+    }
+
+    .developer-page-header h2 {
+        font-size: 24px;
+    }
+
+    .developer-page-header p {
+        font-size: 12px;
+    }
+
+    .developer-main-card {
+        padding: 22px 17px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .developer-contacts-page {
+        padding: 16px 12px;
+    }
+
+    .developer-main-card {
+        padding: 18px 13px;
+    }
+
+    .developer-profile-section {
+        gap: 12px;
+    }
+
+    .developer-avatar {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 26px;
+    }
+
+    .developer-profile-section h3 {
+        font-size: 16px;
+    }
+
+    .developer-contact-item {
+        gap: 10px;
+        padding: 12px 10px;
+    }
+
+    .developer-contact-details span {
+        font-size: 11px;
+    }
+
+}

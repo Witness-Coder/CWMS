@@ -1,0 +1,734 @@
+/* =========================================================
+   CAR WASH MANAGEMENT SYSTEM
+   RECEPTIONIST PAGE - COMPLETE STYLESHEET
+   All page styles are scoped to .receptionist-page to avoid
+   affecting other Manager Dashboard pages.
+========================================================= */
+
+.receptionist-page {
+    width: 100%;
+    min-width: 0;
+    color: #243650;
+}
+
+/* ========================= PAGE HEADER ========================= */
+
+.receptionist-page .receptionist-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    margin: 4px 0 25px;
+}
+
+.receptionist-page .receptionist-page-label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #2878d0;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.7px;
+}
+
+.receptionist-page .receptionist-page-header h2 {
+    margin: 0 0 7px;
+    color: #172b4d;
+    font-size: 28px;
+    font-weight: 750;
+    letter-spacing: -.6px;
+}
+
+.receptionist-page .receptionist-page-header p {
+    margin: 0;
+    color: #8491a5;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.receptionist-page .receptionist-page-header > button {
+    min-height: 43px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 9px;
+    background: #2878d0;
+    box-shadow: 0 5px 14px rgba(40, 120, 208, .17);
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.receptionist-page .receptionist-page-header > button:hover {
+    transform: translateY(-2px);
+    background: #1e65b5;
+    box-shadow: 0 8px 18px rgba(40, 120, 208, .23);
+}
+
+/* ========================= ALERTS ========================= */
+
+.receptionist-page .manager-alert {
+    position: relative;
+    margin: 0 0 20px;
+    padding: 13px 42px 13px 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.receptionist-page .manager-alert.alert-success {
+    border-color: #ccebd8;
+    background: #f0faf4;
+    color: #247647;
+}
+
+.receptionist-page .manager-alert.alert-danger {
+    border-color: #f3d1d1;
+    background: #fff5f5;
+    color: #a83b3b;
+}
+
+.receptionist-page .manager-alert .btn-close {
+    position: absolute;
+    top: 50%;
+    right: 13px;
+    transform: translateY(-50%);
+    font-size: 10px;
+}
+
+/* ========================= SUMMARY CARD ========================= */
+
+.receptionist-page .receptionist-summary {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 150px;
+    overflow: hidden;
+    margin-bottom: 27px;
+    padding: 27px 31px;
+    border-radius: 16px;
+    background: linear-gradient(115deg, #173f73 0%, #2468b8 58%, #2878d0 100%);
+    color: #fff;
+    box-shadow: 0 9px 25px rgba(31, 91, 153, .13);
+}
+
+.receptionist-page .receptionist-summary-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.receptionist-page .receptionist-summary-icon {
+    display: flex;
+    flex: 0 0 62px;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 15px;
+    background: rgba(255,255,255,.13);
+    color: #fff;
+    font-size: 26px;
+}
+
+.receptionist-page .receptionist-summary-content span {
+    display: block;
+    color: rgba(255,255,255,.83);
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.receptionist-page .receptionist-summary-content h3 {
+    margin: 3px 0;
+    color: #fff;
+    font-size: 34px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.receptionist-page .receptionist-summary-content small {
+    color: rgba(255,255,255,.72);
+    font-size: 10px;
+}
+
+.receptionist-page .receptionist-summary-decoration {
+    position: absolute;
+    right: 28px;
+    bottom: -35px;
+    color: rgba(255,255,255,.09);
+    font-size: 132px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* ========================= STAFF SECTION ========================= */
+
+.receptionist-page .receptionists-management-section {
+    margin-bottom: 24px;
+    padding: 24px;
+    border: 1px solid #e9eef5;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 4px 17px rgba(25, 45, 75, .035);
+}
+
+.receptionist-page .receptionists-management-section > .section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf1f6;
+}
+
+.receptionist-page .receptionists-management-section .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.receptionist-page .receptionists-management-section .section-title-icon {
+    display: flex;
+    flex: 0 0 42px;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: #edf5ff;
+    color: #2878d0;
+    font-size: 18px;
+}
+
+.receptionist-page .receptionists-management-section .section-header h5 {
+    margin: 0 0 4px;
+    color: #243650;
+    font-size: 15px;
+    font-weight: 720;
+}
+
+.receptionist-page .receptionists-management-section .section-header small {
+    color: #8a97a9;
+    font-size: 10px;
+}
+
+.receptionist-page .receptionist-count-badge {
+    flex-shrink: 0;
+    padding: 7px 12px;
+    border: 1px solid #dceaff;
+    border-radius: 8px;
+    background: #f0f6ff;
+    color: #2878d0;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+/* ========================= RECEPTIONIST CARDS ========================= */
+
+.receptionist-page .receptionist-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 220px;
+    padding: 20px;
+    border: 1px solid #e8edf4;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(25, 45, 75, .025);
+    transition: transform .23s ease, border-color .23s ease, box-shadow .23s ease;
+}
+
+.receptionist-page .receptionist-card:hover {
+    transform: translateY(-4px);
+    border-color: #cbdff8;
+    box-shadow: 0 12px 27px rgba(25, 65, 115, .085);
+}
+
+.receptionist-page .receptionist-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 19px;
+}
+
+.receptionist-page .receptionist-card .receptionist-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 53px;
+    height: 53px;
+    flex: 0 0 53px;
+    border-radius: 14px;
+    background: #edf5ff;
+    color: #2878d0;
+    font-size: 25px;
+}
+
+.receptionist-page .receptionist-card .role-badge {
+    padding: 6px 10px;
+    border: 1px solid #d9f0e2;
+    border-radius: 7px;
+    background: #effaf3;
+    color: #21834c;
+    font-size: 9px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.receptionist-page .receptionist-card-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.receptionist-page .receptionist-card-info h5 {
+    margin: 0 0 15px;
+    color: #243650;
+    font-size: 15px;
+    font-weight: 720;
+    overflow-wrap: anywhere;
+}
+
+.receptionist-page .receptionist-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.receptionist-page .receptionist-contact > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    min-width: 0;
+    color: #78869a;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.receptionist-page .receptionist-contact i {
+    flex: 0 0 16px;
+    color: #2878d0;
+    font-size: 13px;
+}
+
+.receptionist-page .receptionist-contact span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.receptionist-page .receptionist-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 19px;
+    padding-top: 14px;
+    border-top: 1px solid #edf1f6;
+}
+
+.receptionist-page .receptionist-card-footer > span {
+    color: #8290a3;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.receptionist-page .receptionist-card-footer > span i {
+    color: #239b63;
+}
+
+.receptionist-page .receptionist-card-footer button {
+    padding: 6px 10px;
+    border-radius: 7px;
+    font-size: 10px;
+    font-weight: 650;
+    transition: transform .2s ease, background .2s ease;
+}
+
+.receptionist-page .receptionist-card-footer button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.receptionist-page .receptionist-card-footer button:disabled {
+    cursor: not-allowed;
+    opacity: .65;
+}
+
+/* ========================= EMPTY STATE ========================= */
+
+.receptionist-page .receptionists-management-section .manager-empty-state {
+    padding: 48px 15px;
+    text-align: center;
+}
+
+.receptionist-page .receptionists-management-section .empty-state-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 66px;
+    height: 66px;
+    margin: 0 auto 15px;
+    border-radius: 18px;
+    background: #edf5ff;
+    color: #2878d0;
+    font-size: 26px;
+}
+
+.receptionist-page .receptionists-management-section .manager-empty-state strong {
+    display: block;
+    color: #30435e;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.receptionist-page .receptionists-management-section .manager-empty-state p {
+    margin: 8px 0 17px;
+    color: #8491a5;
+    font-size: 11px;
+}
+
+/* ========================= ADD RECEPTIONIST MODAL ========================= */
+
+.receptionist-page .receptionist-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+    padding: 20px;
+    background: rgba(15, 30, 50, .62);
+    backdrop-filter: blur(5px);
+    animation: receptionistFadeIn .2s ease;
+}
+
+.receptionist-page .receptionist-modal {
+    width: 100%;
+    max-width: 510px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid rgba(255,255,255,.5);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 24px 75px rgba(0,0,0,.22);
+    animation: receptionistModalIn .25s ease;
+}
+
+.receptionist-page .receptionist-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 24px 25px 20px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.receptionist-page .receptionist-modal-header > div {
+    position: relative;
+    min-width: 0;
+    padding-left: 55px;
+}
+
+.receptionist-page .modal-heading-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: #edf5ff;
+    color: #2878d0;
+    font-size: 19px;
+}
+
+.receptionist-page .receptionist-modal-header h5 {
+    margin: 2px 0 6px;
+    color: #243650;
+    font-size: 16px;
+    font-weight: 750;
+}
+
+.receptionist-page .receptionist-modal-header p {
+    margin: 0;
+    color: #8491a5;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.receptionist-page .receptionist-modal-header .btn-close {
+    flex-shrink: 0;
+    margin-top: 3px;
+    font-size: 10px;
+}
+
+.receptionist-page .receptionist-modal-body {
+    padding: 23px 25px;
+}
+
+.receptionist-page .receptionist-modal-body .form-label {
+    margin-bottom: 7px;
+    color: #43536a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.receptionist-page .receptionist-modal-body .input-group-text {
+    min-width: 43px;
+    justify-content: center;
+    border-color: #e2e9f2;
+    background: #f8faff;
+    color: #6683a8;
+}
+
+.receptionist-page .receptionist-modal-body .form-control {
+    min-height: 44px;
+    border-color: #e2e9f2;
+    color: #30435e;
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.receptionist-page .receptionist-modal-body .form-control::placeholder {
+    color: #a6b1bf;
+}
+
+.receptionist-page .receptionist-modal-body .form-control:focus {
+    border-color: #6da3e5;
+    box-shadow: 0 0 0 3px rgba(40,120,208,.10);
+}
+
+/* Generated password information */
+
+.receptionist-page .generated-password-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 19px;
+    padding: 14px;
+    border: 1px solid #dfebfc;
+    border-radius: 10px;
+    background: #f2f7ff;
+}
+
+.receptionist-page .generated-password-icon {
+    display: flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #dceaff;
+    color: #2878d0;
+}
+
+.receptionist-page .generated-password-info strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #31547f;
+    font-size: 11px;
+}
+
+.receptionist-page .generated-password-info p {
+    margin: 0;
+    color: #71839c;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+/* Modal footer */
+
+.receptionist-page .receptionist-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 25px;
+    border-top: 1px solid #edf0f5;
+    background: #fafbfd;
+}
+
+.receptionist-page .receptionist-modal-footer button {
+    min-width: 105px;
+    min-height: 39px;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+/* ========================= LOADING SCREEN ========================= */
+
+.receptionist-loading-screen {
+    min-height: 65vh;
+}
+
+/* ========================= FOOTER ========================= */
+
+.receptionist-page .manager-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 25px;
+    padding: 16px 2px 5px;
+    color: #8995a6;
+    font-size: 10px;
+}
+
+.receptionist-page .manager-footer span:last-child {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.receptionist-page .manager-footer i {
+    color: #239b63;
+}
+
+/* ========================= ANIMATIONS ========================= */
+
+@keyframes receptionistFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes receptionistModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ========================= RESPONSIVE ========================= */
+
+@media (max-width: 768px) {
+    .receptionist-page .receptionist-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .receptionist-page .receptionist-page-header > button {
+        width: 100%;
+    }
+
+    .receptionist-page .receptionist-page-header h2 {
+        font-size: 24px;
+    }
+
+    .receptionist-page .receptionist-summary {
+        min-height: 130px;
+        padding: 21px;
+    }
+
+    .receptionist-page .receptionist-summary-decoration {
+        right: 12px;
+        font-size: 100px;
+    }
+
+    .receptionist-page .receptionists-management-section {
+        padding: 17px;
+    }
+
+    .receptionist-page .receptionist-card {
+        padding: 17px;
+    }
+
+    .receptionist-page .receptionist-modal-header,
+    .receptionist-page .receptionist-modal-body {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .receptionist-page .receptionist-modal-footer {
+        padding: 14px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .receptionist-page .receptionist-summary-content {
+        gap: 13px;
+    }
+
+    .receptionist-page .receptionist-summary-icon {
+        flex-basis: 51px;
+        width: 51px;
+        height: 51px;
+        font-size: 22px;
+    }
+
+    .receptionist-page .receptionist-summary-content h3 {
+        font-size: 29px;
+    }
+
+    .receptionist-page .receptionist-summary-decoration {
+        right: 4px;
+        font-size: 82px;
+    }
+
+    .receptionist-page .receptionists-management-section {
+        padding: 14px;
+    }
+
+    .receptionist-page .receptionists-management-section > .section-header {
+        align-items: flex-start;
+    }
+
+    .receptionist-page .receptionist-count-badge {
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+
+    .receptionist-page .receptionist-modal-overlay {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .receptionist-page .receptionist-modal {
+        max-height: calc(100vh - 24px);
+        margin: auto 0;
+    }
+
+    .receptionist-page .receptionist-modal-header,
+    .receptionist-page .receptionist-modal-body {
+        padding: 17px;
+    }
+
+    .receptionist-page .receptionist-modal-footer {
+        padding: 13px 17px;
+    }
+
+    .receptionist-page .receptionist-modal-footer button {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .receptionist-page .manager-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .receptionist-page *,
+    .receptionist-page *::before,
+    .receptionist-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}

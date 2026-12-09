@@ -1,0 +1,230 @@
+
+/* =========================================
+   MANAGER SETTINGS HEADER
+========================================= */
+
+.manager-settings-section {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.manager-settings-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.manager-settings-header h2 {
+    color: #243650;
+    font-size: 26px;
+    font-weight: 750;
+    margin: 7px 0;
+}
+
+.manager-settings-header p {
+    color: #8491a5;
+    font-size: 13px;
+    margin: 0;
+}
+
+.settings-header-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf4ff;
+    color: #2468c5;
+    border-radius: 14px;
+    font-size: 23px;
+}
+
+
+/* =========================================
+   SETTINGS CARDS
+========================================= */
+
+.settings-card {
+    height: 100%;
+    padding: 27px;
+    background: #fff;
+    border: 1px solid #edf0f5;
+    border-radius: 14px;
+    transition: box-shadow 0.25s ease;
+}
+
+.settings-card:hover {
+    box-shadow: 0 8px 25px rgba(30, 55, 90, 0.06);
+}
+
+
+/* =========================================
+   SETTINGS TITLE
+========================================= */
+
+.settings-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.settings-title > i {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf4ff;
+    color: #2468c5;
+    font-size: 21px;
+}
+
+.settings-title h4 {
+    color: #243650;
+    font-size: 16px;
+    font-weight: 750;
+    margin-bottom: 5px;
+}
+
+.settings-title p {
+    color: #8491a5;
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* =========================================
+   FORM INPUTS
+========================================= */
+
+.settings-card .form-label {
+    display: block;
+    color: #43536a;
+    font-size: 12px;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+.settings-card .form-control {
+    min-height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #e4eaf2;
+    border-radius: 8px;
+    color: #34445c;
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.settings-card .form-control:focus {
+    border-color: #6b9fe4;
+    box-shadow: 0 0 0 3px rgba(36, 104, 197, 0.09);
+}
+
+.settings-card .form-control:disabled {
+    background: #f5f7fa;
+    color: #7b8799;
+    cursor: not-allowed;
+}
+
+.settings-input-hint {
+    display: block;
+    color: #98a3b3;
+    font-size: 10px;
+    margin-top: 6px;
+}
+
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.settings-card .primary-btn {
+    min-height: 42px;
+    padding: 10px 17px;
+    border-radius: 8px;
+    background: #2468c5;
+    color: #fff;
+    border: 1px solid #2468c5;
+    font-size: 12px;
+    font-weight: 650;
+    transition: background 0.2s ease;
+}
+
+.settings-card .primary-btn:hover {
+    background: #1955a6;
+    border-color: #1955a6;
+}
+
+.settings-card .primary-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   ALERTS
+========================================= */
+
+.manager-alert {
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    padding: 13px 16px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .manager-settings-header h2 {
+        font-size: 22px;
+    }
+
+    .manager-settings-header p {
+        max-width: 280px;
+        line-height: 1.6;
+    }
+
+    .settings-header-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 19px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .manager-settings-header {
+        align-items: flex-start;
+    }
+
+    .settings-header-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .settings-title {
+        gap: 11px;
+    }
+
+    .settings-title > i {
+        width: 42px;
+        height: 42px;
+    }
+
+}

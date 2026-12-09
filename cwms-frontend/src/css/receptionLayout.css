@@ -1,0 +1,365 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --reception-primary: #2878d0;
+    --reception-dark: #14243a;
+    --reception-sidebar: #172a43;
+    --reception-background: #f4f7fb;
+    --reception-text: #26364a;
+    --reception-muted: #8995a5;
+    --reception-border: #e8edf3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--reception-background);
+}
+
+.reception-layout {
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.reception-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 250px;
+    background: var(--reception-sidebar);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 16px 18px;
+    z-index: 1000;
+}
+
+.reception-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 27px;
+    border-bottom: 1px solid rgba(255,255,255,0.09);
+}
+
+.reception-brand-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: var(--reception-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.reception-brand h4 {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.reception-brand span {
+    display: block;
+    font-size: 10px;
+    color: #aebbd0;
+    margin-top: 4px;
+}
+
+/* PROFILE */
+
+.reception-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 24px 2px 30px;
+    padding: 13px 10px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 12px;
+}
+
+.reception-profile-avatar {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: #dceaff;
+    color: var(--reception-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.reception-profile-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.reception-profile-info strong {
+    display: block;
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.reception-profile-info span {
+    display: block;
+    font-size: 10px;
+    color: #aebbd0;
+    margin-top: 4px;
+}
+
+.reception-online-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #35d39a;
+}
+
+/* NAVIGATION */
+
+.reception-nav-title {
+    display: block;
+    padding: 0 11px;
+    color: #8c9cb2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 12px;
+}
+
+.reception-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.reception-nav a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    border-radius: 9px;
+    text-decoration: none;
+    color: #b9c5d5;
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.reception-nav a i {
+    font-size: 17px;
+}
+
+.reception-nav a:hover {
+    background: rgba(255,255,255,0.07);
+    color: #fff;
+}
+
+.reception-nav a.active {
+    background: var(--reception-primary);
+    color: #fff;
+}
+
+/* SIDEBAR BOTTOM */
+
+.reception-sidebar-bottom {
+    margin-top: auto;
+}
+
+.reception-logout-btn {
+    width: 100%;
+    border: none;
+    background: rgba(255,255,255,0.06);
+    color: #e5ebf3;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.reception-logout-btn:hover {
+    background: rgba(255, 80, 80, 0.17);
+    color: #ff9999;
+}
+
+.reception-logout-btn i {
+    font-size: 17px;
+}
+
+.reception-sidebar-footer {
+    border-top: 1px solid rgba(255,255,255,0.09);
+    margin-top: 20px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.reception-sidebar-footer span,
+.reception-sidebar-footer small {
+    display: block;
+    font-size: 9px;
+    color: #9eacc0;
+}
+
+.reception-sidebar-footer small {
+    margin-top: 5px;
+}
+
+/* MAIN */
+
+.reception-main {
+    margin-left: 250px;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.reception-header {
+    height: 76px;
+    background: #fff;
+    border-bottom: 1px solid var(--reception-border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.reception-header-left h5 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--reception-dark);
+    margin: 0;
+}
+
+.reception-header-left span {
+    display: block;
+    color: var(--reception-muted);
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.reception-header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reception-header-user-icon {
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    background: #e9f2ff;
+    color: var(--reception-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.reception-header-user-info strong {
+    display: block;
+    font-size: 11px;
+    color: var(--reception-dark);
+}
+
+.reception-header-user-info span {
+    display: block;
+    font-size: 10px;
+    color: var(--reception-muted);
+    margin-top: 3px;
+}
+
+/* PAGE CONTENT */
+
+.reception-outlet {
+    padding: 30px;
+    min-height: calc(100vh - 76px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .reception-sidebar {
+        width: 70px;
+        padding: 20px 9px;
+    }
+
+    .reception-brand {
+        justify-content: center;
+        padding: 0 0 20px;
+    }
+
+    .reception-brand > div:last-child,
+    .reception-profile-info,
+    .reception-online-dot,
+    .reception-nav-title,
+    .reception-nav a span,
+    .reception-logout-btn span,
+    .reception-sidebar-footer {
+        display: none;
+    }
+
+    .reception-profile {
+        justify-content: center;
+        padding: 8px 0;
+    }
+
+    .reception-nav a,
+    .reception-logout-btn {
+        justify-content: center;
+        padding: 13px 5px;
+    }
+
+    .reception-main {
+        margin-left: 70px;
+    }
+
+    .reception-header {
+        padding: 0 15px;
+    }
+
+    .reception-outlet {
+        padding: 18px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .reception-sidebar {
+        width: 58px;
+    }
+
+    .reception-main {
+        margin-left: 58px;
+    }
+
+    .reception-header {
+        height: 68px;
+    }
+
+    .reception-header-left h5 {
+        font-size: 12px;
+    }
+
+    .reception-header-left span {
+        font-size: 8px;
+    }
+
+    .reception-header-user-info {
+        display: none;
+    }
+}

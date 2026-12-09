@@ -1,0 +1,502 @@
+
+.reception-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.reception-page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.reception-page-heading h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: #172a43;
+    margin: 0;
+}
+
+.reception-page-heading p {
+    font-size: 12px;
+    color: #8995a5;
+    margin: 7px 0 0;
+}
+
+.reception-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #53657b;
+}
+
+/* WELCOME */
+
+.reception-welcome-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px 30px;
+    margin-bottom: 24px;
+    border-radius: 13px;
+    background: linear-gradient(110deg, #2878d0, #185da9);
+    color: #fff;
+    overflow: hidden;
+}
+
+.reception-welcome-text > span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    color: #d9eaff;
+}
+
+.reception-welcome-text h3 {
+    font-size: 21px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.reception-welcome-text p {
+    font-size: 11px;
+    color: #e3efff;
+    margin: 0;
+}
+
+.reception-welcome-icon {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    flex-shrink: 0;
+}
+
+/* ALERTS */
+
+.reception-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.reception-alert span {
+    flex: 1;
+}
+
+.reception-alert button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: inherit;
+}
+
+.reception-alert-success {
+    background: #e9f8f0;
+    border: 1px solid #c8ead7;
+    color: #16834e;
+}
+
+.reception-alert-error {
+    background: #fff0f0;
+    border: 1px solid #f4d0d0;
+    color: #c03939;
+}
+
+/* REGISTER CARD */
+
+.reception-register-card {
+    background: #fff;
+    border: 1px solid #e8edf3;
+    border-radius: 13px;
+    padding: 25px;
+    box-shadow: 0 4px 18px rgba(28, 49, 75, 0.035);
+}
+
+.reception-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.reception-section-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf3ff;
+    color: #2878d0;
+    font-size: 20px;
+}
+
+.reception-section-heading h4 {
+    margin: 0;
+    color: #172a43;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.reception-section-heading p {
+    margin: 5px 0 0;
+    color: #8995a5;
+    font-size: 10px;
+}
+
+/* FORM */
+
+.reception-form-section {
+    padding: 23px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.reception-form-section h5 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #31445b;
+    margin: 0 0 17px;
+}
+
+.reception-form-section h5 i {
+    color: #2878d0;
+    margin-right: 8px;
+}
+
+.reception-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.reception-form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #53657b;
+    margin-bottom: 8px;
+}
+
+.reception-form-group label span {
+    color: #e05252;
+}
+
+.reception-form-group input {
+    width: 100%;
+    height: 43px;
+    border: 1px solid #dfe6ee;
+    border-radius: 8px;
+    outline: none;
+    padding: 0 13px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #26364a;
+    transition: 0.2s;
+}
+
+.reception-form-group input:focus {
+    border-color: #2878d0;
+    box-shadow: 0 0 0 3px rgba(40,120,208,0.10);
+}
+
+.reception-form-group input::placeholder {
+    color: #aab4c1;
+}
+
+/* SERVICES */
+
+.reception-services-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 17px;
+}
+
+.reception-services-heading h5 {
+    margin-bottom: 5px;
+}
+
+.reception-services-heading p {
+    margin: 0;
+    font-size: 10px;
+    color: #8995a5;
+}
+
+.reception-service-count {
+    background: #eaf3ff;
+    color: #2878d0;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.reception-services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.reception-service-option {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e4eaf1;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.reception-service-option:hover {
+    border-color: #91b9e9;
+    background: #f9fbff;
+}
+
+.reception-service-option.selected {
+    border-color: #2878d0;
+    background: #f0f6ff;
+}
+
+.reception-service-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.reception-custom-checkbox {
+    width: 19px;
+    height: 19px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.reception-service-option.selected .reception-custom-checkbox {
+    background: #2878d0;
+    border-color: #2878d0;
+}
+
+.reception-custom-checkbox i {
+    display: none;
+    font-size: 13px;
+}
+
+.reception-service-option.selected .reception-custom-checkbox i {
+    display: block;
+}
+
+.reception-service-details strong {
+    display: block;
+    font-size: 11px;
+    color: #31445b;
+}
+
+.reception-service-details small {
+    display: block;
+    margin-top: 5px;
+    font-size: 10px;
+    color: #2878d0;
+    font-weight: 700;
+}
+
+.reception-no-services {
+    padding: 20px;
+    text-align: center;
+    border: 1px dashed #dce4ed;
+    border-radius: 9px;
+    color: #8995a5;
+    font-size: 11px;
+}
+
+.reception-no-services i {
+    margin-right: 7px;
+}
+
+/* TOTAL */
+
+.reception-total-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background: #f3f7fc;
+}
+
+.reception-total-section span {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #31445b;
+}
+
+.reception-total-section small {
+    display: block;
+    margin-top: 5px;
+    font-size: 10px;
+    color: #8995a5;
+}
+
+.reception-total-section strong {
+    color: #2878d0;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+/* FORM FOOTER */
+
+.reception-form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 11px;
+    margin-top: 22px;
+}
+
+.reception-reset-btn,
+.reception-submit-btn {
+    min-height: 42px;
+    padding: 0 18px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: 0.2s;
+}
+
+.reception-reset-btn {
+    border: 1px solid #dfe6ee;
+    background: #fff;
+    color: #64748b;
+}
+
+.reception-reset-btn:hover {
+    background: #f4f7fb;
+}
+
+.reception-submit-btn {
+    border: none;
+    background: #2878d0;
+    color: #fff;
+}
+
+.reception-submit-btn:hover:not(:disabled) {
+    background: #1c65b6;
+    transform: translateY(-1px);
+}
+
+.reception-submit-btn:disabled,
+.reception-reset-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* LOADING */
+
+.reception-loading {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    color: #8995a5;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .reception-page-heading h2 {
+        font-size: 20px;
+    }
+
+    .reception-welcome-card {
+        padding: 22px;
+    }
+
+    .reception-register-card {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .reception-page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reception-welcome-card {
+        padding: 20px;
+    }
+
+    .reception-welcome-text h3 {
+        font-size: 17px;
+    }
+
+    .reception-welcome-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 28px;
+    }
+
+    .reception-form-grid,
+    .reception-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reception-services-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .reception-total-section strong {
+        font-size: 15px;
+    }
+
+    .reception-form-footer {
+        flex-direction: column-reverse;
+    }
+
+    .reception-reset-btn,
+    .reception-submit-btn {
+        width: 100%;
+    }
+
+}

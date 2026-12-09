@@ -1,0 +1,303 @@
+/* =====================================================
+   ROOT VARIABLES
+===================================================== */
+
+:root {
+    --primary: #079dcc;
+    --primary-dark: #05779d;
+
+    --dark: #061a2e;
+    --dark-2: #092842;
+
+    --light: #f5f9fc;
+
+    --text: #172033;
+    --muted: #687586;
+
+    --white: #ffffff;
+
+    --border: #e5edf3;
+
+    --shadow: 0 20px 60px rgba(0, 30, 60, 0.10);
+}
+
+
+/* =====================================================
+   GENERAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    padding: 17px 0;
+
+    background: rgba(4, 20, 37, 0.90);
+
+    backdrop-filter: blur(14px);
+
+    transition: all .3s ease;
+}
+
+.navbar.scrolled {
+    padding: 11px 0;
+
+    background: rgba(3, 15, 28, .98);
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, .15);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: white !important;
+}
+
+.nav-link {
+    position: relative;
+
+    margin: 0 7px;
+
+    color: rgba(255, 255, 255, .68) !important;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white !important;
+}
+
+.nav-link::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--primary);
+
+    transform: translateX(-50%);
+
+    transition: .3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 20px;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero-section {
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 17, 31, .98),
+            rgba(3, 17, 31, .82),
+            rgba(3, 17, 31, .48)
+        ),
+        url("https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=2200&q=90");
+
+    background-size: cover;
+
+    background-position: center;
+
+    overflow: hidden;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =====================================================
+   HERO TEXT
+===================================================== */
+
+.hero-section h1 {
+    margin-top: 25px;
+
+    max-width: 650px;
+
+    font-size: clamp(45px, 6vw, 72px);
+
+    line-height: 1.03;
+
+    letter-spacing: -3px;
+
+    font-weight: 900;
+}
+
+.hero-section h1 span {
+    color: #4cddff;
+}
+
+.hero-section p {
+    max-width: 600px;
+
+    margin-top: 25px;
+
+    color: rgba(255, 255, 255, .67);
+
+    line-height: 1.8;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   HERO BUTTONS
+===================================================== */
+
+.hero-section .btn {
+    padding: 13px 23px;
+
+    border-radius: 50px;
+
+    font-weight: 700;
+}
+
+.hero-section .btn-primary {
+    background: var(--primary);
+
+    border-color: var(--primary);
+}
+
+.hero-section .btn-primary:hover {
+    background: white;
+
+    color: var(--primary);
+}
+
+
+/* =====================================================
+   SECTION HEADINGS
+===================================================== */
+
+section h2 {
+    font-weight: 850;
+}
+
+section > .container {
+    position: relative;
+}
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.card {
+    transition: .4s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: var(--shadow) !important;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background: #03111f !important;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 100px 0 80px;
+    }
+
+    .hero-section .row {
+        text-align: center;
+    }
+
+    .hero-section p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding-top: 80px;
+    }
+
+    .hero-section h1 {
+        font-size: 44px;
+
+        letter-spacing: -2px;
+    }
+
+    .hero-section .btn {
+        width: 100%;
+
+        margin-bottom: 10px;
+    }
+
+}

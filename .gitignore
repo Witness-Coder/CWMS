@@ -1,0 +1,50 @@
+
+# Java / Spring Boot Backend
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.sts4-cache/
+
+# React / Vite Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+
+# Spring Tool Suite / Eclipse workspace
+CarWashManagementSystem/.metadata/
+CarWashManagementSystem/.settings/
+CarWashManagementSystem/.classpath
+CarWashManagementSystem/.project
+
+# Backend build
+CarWashManagementSystem/target/
+
+# Frontend dependencies and build
+cwms-frontend/node_modules/
+cwms-frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
